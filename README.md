@@ -50,4 +50,4 @@ Also: selected from 100+ students for **Aurora** (AISO × ABN AMRO) — an agent
 
 ---
 
-📫 melyassae@gmail.com · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
+📫 melyassae@gmail.com · [LinkedIn](https://www.linkedin.com/in/el-yassae-mahria-a2274131a/)
