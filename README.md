@@ -1,54 +1,53 @@
 # El Yassae Mahria
 
-Second-year Computer Science student at Vrije Universiteit Amsterdam  
-Interested in AI-assisted automation, system integrations, and applied AI
+AI Engineer @ Studocu · Computer Science student @ VU Amsterdam
+
+I build and ship production AI systems and full-stack applications. Everything below is deployed and used by real people.
 
 ---
 
-## About me
+## What I do
 
-I enjoy building small but complete systems that automate real workflows.
-Most of my work focuses on:
-- AI-assisted automation (n8n, LLMs)
-- API integrations and structured data flows
-- Retrieval-Augmented Generation (RAG) systems
-- Backend services that connect tools together
+- **Agentic AI systems** — LLM agents with tool use, RAG pipelines, and evaluation (LangGraph, Anthropic SDK, Langfuse)
+- **Full-stack applications** — Next.js, TypeScript, React on the front, Python/FastAPI on the back
+- **AI automation pipelines** — document processing, form automation, and workflow systems that connect real business tools
 
-I learn best by building, debugging, and iterating on real systems.
+Currently: building AI study features at Studocu (70M+ monthly users), engineering an AI document extraction system at Aerox, and running [Lanceer Studio](https://www.lanceerstudio.nl/en) on the side.
 
 ---
 
-## Selected Projects
+## Selected work
 
-### 🔹 AI-assisted Email & Workflow Automation (n8n)
-- Built multi-step automation workflows using Gmail triggers and APIs
-- Used LLMs for classification, routing, and drafting responses
-- Worked with JSON data flows, webhooks, and conditional logic
+### 🕌 School Management Platform
+Production, bilingual (Dutch/Arabic, full RTL) platform digitizing a mosque school's operations — 3 classes, 25+ students, 8+ teachers. Phone-OTP auth, role-based access, GDPR-conscious children's data handling, atomic teaching workflows, parent portal.
+`TypeScript · Next.js · PostgreSQL · Drizzle · Playwright · GitHub Actions CI`
 
-### 🔹 RAG-based Internal Chatbot
-- Designed an end-to-end RAG pipeline (ingestion → embeddings → retrieval → response)
-- Used FastAPI for backend APIs
-- Worked with vector databases and caching (Redis)
+### 🤖 YamieBot — Agentic RAG Assistant
+Production WhatsApp assistant for a multi-brand restaurant group. Claude controls its own retrieval via tool use: deciding when to search, which knowledge domains to target, and refining searches mid-turn. React admin dashboard with full retrieval debug logs.
+`Python · FastAPI · Anthropic SDK · Pinecone · Redis · Twilio`
 
----
+### 📄 Go/No-Go Automation Pipeline
+Form submissions → deterministic rule engine → Notion → Claude-generated Dutch narrative reports → routed emails. Full Langfuse observability, replay system for failed submissions. First of 8 planned form automations.
+`Python · FastAPI · Claude · Notion API · Langfuse · Railway`
 
-## Tech Stack
+### 📰 AI Newsletter Pipeline
+Fully autonomous daily pipeline: scrapes 5 news sources, curates with Claude, ships an HTML newsletter via Gmail. Runs unattended on a VPS for about a cent a day.
+`Python · Anthropic SDK · Gmail API (OAuth2) · n8n · Docker`
 
-**Automation & AI**
-- n8n, LLMs, RAG, LlamaIndex, Vector Databases (Pinecone)
+### 🎓 Study Companion — LangGraph RAG Agent
+LangGraph agent answering questions over study notes with citations. Router node with conditional edges, FAISS retrieval, Langfuse tracing, LLM-as-judge eval suite.
+`LangGraph · LangChain · FAISS · Langfuse`
 
-**Backend & APIs**
-- Python, FastAPI, Node.js
-- REST APIs, authentication, JSON data flows
-
-**Frontend**
-- React, Tailwind CSS
-
-**Other**
-- Git, GitHub, MongoDB, Supabase, Redis, Railway
+Also: selected from 100+ students for **Aurora** (AISO × ABN AMRO) — an agentic AI system for content teams at the bank.
 
 ---
 
-📫 **Contact**
-- Email: melyassae@gmail.com
-- GitHub: https://github.com/elyassae5
+## Stack
+
+**AI/LLM** — Anthropic, OpenAI, Gemini APIs · RAG · agentic workflows & tool use · LangGraph · LlamaIndex · Langfuse · Pinecone · LLM evaluation
+**Languages & frameworks** — Python (FastAPI, Pydantic) · TypeScript · Next.js · React · Node.js
+**Infra** — PostgreSQL · Supabase · Redis · Docker · Railway · Vercel · VPS (Ubuntu) · GitHub Actions
+
+---
+
+📫 melyassae@gmail.com · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
