@@ -1,53 +1,30 @@
 # El Yassae Mahria
 
-AI Engineer @ Studocu · Computer Science student @ VU Amsterdam
+AI engineer in Amsterdam. I build AI systems and the software and infrastructure around them, and I take them from the first conversation with the business to a live release.
 
-I build and ship production AI systems and full-stack applications. Everything below is deployed and used by real people.
+Final-year Computer Science student at VU Amsterdam.
 
----
+## What I work on
+- **Agent backends:** LLM agents with tool use, RAG, and human review on risky actions
+- **LLM evaluation and guardrails:** measuring whether an AI feature actually works, and keeping it safe in production
+- **Delivery pipelines and infrastructure:** release gates, preview environments, monitoring, so a team ships safely and often
 
-## What I do
+## Experience
+- Leading development and delivery at a hospitality tech platform live in 40+ locations
+- AI engineering at Studocu (70M+ monthly users): production LangGraph agents and evaluation
+- Lead development of an industrial operations platform at Aerox
+- ABN AMRO AURORA: one of five students selected from about 104 to build an agentic AI system for the bank's content teams
 
-- **Agentic AI systems** — LLM agents with tool use, RAG pipelines, and evaluation (LangGraph, Anthropic SDK, Langfuse)
-- **Full-stack applications** — Next.js, TypeScript, React on the front, Python/FastAPI on the back
-- **AI automation pipelines** — document processing, form automation, and workflow systems that connect real business tools
+Most of my production work lives in private repositories. The public projects below are my own.
 
-Currently: building AI study features at Studocu (70M+ monthly users), engineering an AI document extraction system at Aerox, and running [Lanceer Studio](https://www.lanceerstudio.nl/en) on the side.
-
----
-
-## Selected work
-
-### 🕌 School Management Platform
-Production, bilingual (Dutch/Arabic, full RTL) platform digitizing a mosque school's operations — 3 classes, 25+ students, 8+ teachers. Phone-OTP auth, role-based access, GDPR-conscious children's data handling, atomic teaching workflows, parent portal.
-`TypeScript · Next.js · PostgreSQL · Drizzle · Playwright · GitHub Actions CI`
-
-### 🤖 YamieBot — Agentic RAG Assistant
-Production WhatsApp assistant for a multi-brand restaurant group. Claude controls its own retrieval via tool use: deciding when to search, which knowledge domains to target, and refining searches mid-turn. React admin dashboard with full retrieval debug logs.
-`Python · FastAPI · Anthropic SDK · Pinecone · Redis · Twilio`
-
-### 📄 Go/No-Go Automation Pipeline
-Form submissions → deterministic rule engine → Notion → Claude-generated Dutch narrative reports → routed emails. Full Langfuse observability, replay system for failed submissions. First of 8 planned form automations.
-`Python · FastAPI · Claude · Notion API · Langfuse · Railway`
-
-### 📰 AI Newsletter Pipeline
-Fully autonomous daily pipeline: scrapes 5 news sources, curates with Claude, ships an HTML newsletter via Gmail. Runs unattended on a VPS for about a cent a day.
-`Python · Anthropic SDK · Gmail API (OAuth2) · n8n · Docker`
-
-### 🎓 Study Companion — LangGraph RAG Agent
-LangGraph agent answering questions over study notes with citations. Router node with conditional edges, FAISS retrieval, Langfuse tracing, LLM-as-judge eval suite.
-`LangGraph · LangChain · FAISS · Langfuse`
-
-Also: selected from 100+ students for **Aurora** (AISO × ABN AMRO) — an agentic AI system for content teams at the bank.
-
----
+## Public projects
+- **[Study Companion](https://github.com/elyassae5/study-companion):** LangGraph agent that answers questions from your own notes with citations, a question router, Langfuse tracing and an LLM-as-judge eval
+- **[AI Newsletter Pipeline](https://github.com/elyassae5/ai-newsletter-pipeline):** scrapes news daily, Claude curates and summarizes, an HTML newsletter goes out via the Gmail API, unattended
+- **[Byte Buddy](https://github.com/elyassae5/bunq-buddy):** bunq Hackathon 7.0 team build, a multimodal agent that hears, sees and acts on the bunq API
 
 ## Stack
+**AI:** Anthropic and OpenAI APIs, LangGraph, RAG, tool use, Langfuse, LLM evaluation
+**Languages:** Python (FastAPI, Pydantic), TypeScript (Next.js, React, Node.js)
+**Infra:** PostgreSQL, Supabase, Redis, Docker, GitHub Actions, Sentry, Vercel, Railway, Linux VPS
 
-**AI/LLM** — Anthropic, OpenAI, Gemini APIs · RAG · agentic workflows & tool use · LangGraph · LlamaIndex · Langfuse · Pinecone · LLM evaluation
-**Languages & frameworks** — Python (FastAPI, Pydantic) · TypeScript · Next.js · React · Node.js
-**Infra** — PostgreSQL · Supabase · Redis · Docker · Railway · Vercel · VPS (Ubuntu) · GitHub Actions
-
----
-
-📫 melyassae@gmail.com · [LinkedIn](https://www.linkedin.com/in/el-yassae-mahria-a2274131a/)
+[LinkedIn](https://www.linkedin.com/in/el-yassae-mahria-a2274131a/) · melyassae@gmail.com
