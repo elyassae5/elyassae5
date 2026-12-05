@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:4338ca,100:06b6d4&height=210&section=header&text=El%20Yassae%20Mahria&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=AI%20engineer%20%C2%B7%20Amsterdam&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="El Yassae Mahria, AI engineer in Amsterdam" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:4338ca,100:06b6d4&height=210&section=header&text=El%20Yassae%20Mahria&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Software%20%26%20AI%20engineer%20%C2%B7%20Amsterdam&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="El Yassae Mahria, software and AI engineer in Amsterdam" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=6366F1&center=true&vCenter=true&width=680&lines=I+build+AI+systems+and+the+infrastructure+around+them;Agent+backends+%C2%B7+LLM+evals+%C2%B7+guardrails;From+the+first+conversation+to+a+live+release;Live+in+40%2B+locations+and+counting" alt="I build AI systems and the infrastructure around them" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=6366F1&center=true&vCenter=true&width=680&lines=Software+and+AI+engineer;I+build+AI+systems+and+the+infrastructure+around+them;Agent+backends+%C2%B7+LLM+evals+%C2%B7+guardrails;From+the+first+conversation+to+a+live+release;Live+in+40%2B+locations+and+counting" alt="Software and AI engineer" />
 </p>
 
 <p align="center">
@@ -16,8 +16,9 @@
 
 ### What I do
 
-I build AI systems and the software and infrastructure around them, and I take them from the first conversation with the business to a live release.
+I'm a software and AI engineer. I build AI systems and the software and infrastructure around them, and I take them from the first conversation with the business to a live release.
 
+- **Full-stack software:** web apps, APIs and integrations in TypeScript and Python, built to run in production
 - **Agent backends:** LLM agents with tool use, RAG, and human review on risky actions
 - **LLM evaluation and guardrails:** measuring whether an AI feature actually works, and keeping it safe in production
 - **Delivery pipelines and infrastructure:** release gates, preview environments and monitoring, so a team ships safely and often
