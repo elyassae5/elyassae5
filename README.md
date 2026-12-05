@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:4338ca,100:06b6d4&height=210&section=header&text=El%20Yassae%20Mahria&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Software%20%26%20AI%20engineer%20%C2%B7%20Amsterdam&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="El Yassae Mahria, software and AI engineer in Amsterdam" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:4338ca,100:06b6d4&height=210&section=header&text=El%20Yassae%20Mahria&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Software%20and%20AI%20engineer%20%C2%B7%20Amsterdam&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="El Yassae Mahria, software and AI engineer in Amsterdam" />
 </p>
 
 <p align="center">
